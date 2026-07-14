@@ -1,6 +1,11 @@
 require("dotenv").config()
-const app = requires("./src/app.js");
+const app = require("./src/app.js");
+const connect2DB = require("./src/models/db.js");
+const dns = require("dns");
 
-app.list(3000,()=>{
+dns.setServers(["1.1.1.1","8.8.8.8"])
+connect2DB();
+
+app.listen(3000,()=>{
     console.log("Server is running on port 3000 ")
 })

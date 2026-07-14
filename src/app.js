@@ -6,4 +6,4 @@ const app = express();
 app.use(express);
 
 
-module.export = app
+module.exports = app
