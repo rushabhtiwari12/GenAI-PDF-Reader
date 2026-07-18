@@ -22,7 +22,6 @@ if(isTokenBlacklisted){
 try {
     const decoded = jwt.verify(token,process.env.JWT_SECRET)
     req.user = decoded;
-    console.log("Auth middleware")
     next();
 
 } catch (error) {
